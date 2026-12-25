@@ -1,0 +1,31 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Míster_nova.script, portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#eef1fb;--ink:#101a4a;--p:#fff;--hi:#ffd23f;--blue:#2337c6}
+@media(prefers-color-scheme:dark){:root{--bg:#0a0f2b;--ink:#e8ebff;--p:#141c48}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:16px}
+header{background:var(--blue);color:#fff;border-radius:20px 20px 20px 4px;padding:28px 22px}
+h1{font-size:clamp(2rem,9vw,3.6rem);line-height:1.05;margin:0 0 12px}
+h2{margin:32px 0 12px}
+.board{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+article{background:var(--p);border-radius:14px;padding:18px;border-top:6px solid var(--blue)}
+article.on{border-color:var(--hi)}
+article h3{margin:0 0 6px}article small{font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{padding:14px 20px;border-radius:12px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700}
+.links a:first-child{background:var(--hi);border-color:var(--hi);color:#101a4a}
+video{width:100%;max-height:420px;border-radius:10px;background:#000}
+</style></head><body><main>
+<header><h1>Míster_<wbr>nova.script</h1><p>Ouattara Ismaël Wahota, Abidjan<br>Administrateur Réseaux & IT, Développeur Web & 3D, Expert Pédagogique Robotique & IA</p></header>
+<h2>Tableau de bord des projets</h2>
+<div class="board">
+<article class="on"><small>En finalisation</small><h3>BLOODCHAIN</h3><p>Station d’alerte pour les urgences de sang, préparée pour la compétition SFA. Phase 1 : écran LCD et trois boutons (A, B, urgence) sur Arduino Mega. GSM à venir.</p><video src="bloodchain.mp4" controls muted playsinline preload="metadata" aria-label="Début du projet BLOODCHAIN"></video><small>Phase 1, avec un concept 3D du boîtier</small></article>
+<article><small>Projet de club, SFA</small><h3>Robot de reboisement</h3><p>La robotique au service de la replantation des arbres.</p></article>
+<article><small>Projet de club, SFA</small><h3>Bateau nettoyeur de lagune</h3><p>Un bateau pensé pour débarrasser la lagune de ses déchets.</p></article>
+</div>
+<h2>Me contacter</h2>
+<div class="links"><a href="https://wa.me/2250707928201">WhatsApp</a><a href="mailto:wahotaismael@gmail.com">E-mail</a></div>
+</main></body></html>
